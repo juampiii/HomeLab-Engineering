@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+node_modules/
+.pnpm-store/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.dump
+*.backup
+*.tar.gz
+.DS_Store

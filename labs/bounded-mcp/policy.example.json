@@ -1,0 +1,25 @@
+{
+  "publication_enabled": false,
+  "loopback_port_range": [18000, 18039],
+  "external_apps": {},
+  "agents": {
+    "mcp-codex": {
+      "prefix": "codex-",
+      "max_apps": 3,
+      "image_prefixes": ["ghcr.io/example/"],
+      "hostnames": [],
+      "redirect_hostnames": [],
+      "external_apps": [],
+      "tools": ["server_status", "mealapi_status", "app_list", "app_status", "app_create", "app_deploy", "app_restart", "publication_plan", "route_set", "route_remove"]
+    },
+    "mcp-claude": {
+      "prefix": "claude-",
+      "max_apps": 3,
+      "image_prefixes": ["ghcr.io/example/"],
+      "hostnames": [],
+      "redirect_hostnames": [],
+      "external_apps": [],
+      "tools": ["server_status", "mealapi_status", "app_list", "app_status", "app_create", "app_deploy", "app_restart", "publication_plan", "route_set", "route_remove"]
+    }
+  }
+}
